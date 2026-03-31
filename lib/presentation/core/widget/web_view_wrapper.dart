@@ -48,8 +48,11 @@ class _WebViewWrapperState extends State<WebViewWrapper> {
               child: Scaffold(
                 appBar: AppBar(
                   backgroundColor: AppColors.backgroundDark,
-                  title: Text(widget.title,
-                    style: TextStyle(color: Colors.white,fontWeight: FontWeight.w600,fontSize: 20),),
+                  title: Padding(
+                    padding: const EdgeInsets.only(left: 90),
+                    child: Text(widget.title,
+                      style: TextStyle(color: Colors.white,fontWeight: FontWeight.w600,fontSize: 20),),
+                  ),
                   leading: IconButton(
                     onPressed: () => Navigator.pop(context),
                     icon: Icon(Icons.arrow_back_ios,color: Colors.white,),
