@@ -30,7 +30,7 @@ class _HomeScreenState extends State<HomeScreen> {
       appBar: AppBar(
         backgroundColor: AppColors.backgroundDark,
         title: Row(
-          spacing: 5,
+          spacing: 2,
           children: [
             Container(
               height: 26,
